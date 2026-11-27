@@ -141,25 +141,37 @@ export const skillsData = [
 export const experienceData = [
   {
     id: 1,
-    role: "Web Development Intern",
+    role: "Full Stack Developer",
     company: "Bits Phile (Pvt)",
-    location: "Jauharabad, Khushab, Pakistan",
-    duration: "5 Months",
-    period: "August 2024 - January 2025",
-    description: "Completed an intensive 5-month on-site internship building commercial full-stack web applications with React.js, Node.js, Express.js, MySQL, and Tailwind CSS. Collaborated directly with lead engineers on architecture, API design, database schemas, and client deliverables.",
+    location: "Jauharabad, Punjab, Pakistan",
+    duration: "2+ Years",
+    period: "March 2024 - November 2026",
+    description: "Built and maintained full stack web applications with React.js, Node.js, Express.js, and MySQL. Delivered production web applications, created reusable UI components, and integrated secure RESTful APIs with database schemas.",
     bullets: [
-      "Engineered responsive, modular React.js user interfaces with reusable component trees and optimized render lifecycles.",
-      "Designed and implemented 15+ RESTful API endpoints in Node.js and Express.js with custom middleware for authentication and request validation.",
-      "Modeled relational MySQL databases, structured primary/foreign key schemas, and wrote optimized SQL queries for high-throughput CRUD actions.",
-      "Integrated front-end forms with back-end endpoints using asynchronous JavaScript, structured error boundaries, and user feedback toasts.",
-      "Managed version control using Git and GitHub, participating in code reviews and adhering to strict clean-code and DRY conventions.",
-      "Spearheaded UI redesigns using Tailwind CSS, improving mobile responsiveness and reducing CSS bundle sizes by 35%.",
-      "Collaborated in sprint planning meetings, estimated feature turnaround times accurately, and met 100% of sprint deadlines."
+      "Built and maintained full stack web applications with React.js, Node.js, Express.js, and MySQL.",
+      "Created reusable React components and responsive interfaces styled with Tailwind CSS.",
+      "Designed and tested RESTful APIs that connected front-end clients to MySQL databases.",
+      "Collaborated with team members to meet project requirements and deadlines."
     ],
-    tech: ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "Git", "GitHub", "Postman", "XAMPP"]
+    tech: ["React.js", "Next.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "RESTful APIs", "Git", "GitHub", "Vercel"]
   },
   {
     id: 2,
+    role: "Web Development Intern",
+    company: "Bits Phile (Pvt)",
+    location: "Jauharabad, Punjab, Pakistan",
+    duration: "6 Months",
+    period: "September 2023 - February 2024",
+    description: "Built full stack application features with HTML5, CSS3, JavaScript (ES6+), React.js, and Node.js. Progressed to a full-time Full Stack Developer role after the internship.",
+    bullets: [
+      "Built full stack application features with HTML5, CSS3, JavaScript (ES6+), React.js, and Node.js.",
+      "Created reusable component trees and responsive mobile-first layouts.",
+      "Progressed to a full-time Full Stack Developer role after the internship."
+    ],
+    tech: ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Node.js", "MySQL", "Tailwind CSS", "Git"]
+  },
+  {
+    id: 3,
     role: "Freelance Full-Stack Developer",
     company: "Independent Practice",
     location: "Remote / Worldwide",
@@ -364,7 +376,7 @@ export const certificationsData = [
   },
   {
     id: 2,
-    title: "React Basics & Modern UI Development",
+    title: "React Basics",
     issuer: "Meta (Coursera)",
     type: "Professional Specialization",
     skills: "React Components, Props & State, React Hooks, JSX, Interactive Event Handling, Component Lifecycle",
@@ -372,18 +384,18 @@ export const certificationsData = [
   },
   {
     id: 3,
+    title: "Prompt Engineering for Generative AI: Build Better AI Prompts",
+    issuer: "IBM by Coursera",
+    type: "AI & Prompt Engineering Certification",
+    skills: "Prompt Engineering, Generative AI, LLMs, AI Tools (Base44, Claude, Gemini, DeepSeek, Antigravity)",
+    date: "2025"
+  },
+  {
+    id: 4,
     title: "JavaScript Algorithms & Data Structures",
     issuer: "freeCodeCamp",
     type: "Technical Certification",
     skills: "ES6+, Asynchronous JavaScript, Array Manipulation, Functional Programming, Object-Oriented JS",
-    date: "2024"
-  },
-  {
-    id: 4,
-    title: "Backend Development with Node.js & Express",
-    issuer: "Online Learning / Self-Directed",
-    type: "Backend Certification",
-    skills: "REST API Design, Middleware Pipeline, MySQL Connectivity, HTTP Status Codes, Error Handling",
     date: "2024"
   }
 ];
@@ -828,7 +840,7 @@ export const faqsData = [
     id: 3,
     category: "Resume & Verified Credentials",
     question: "Can I inspect and download your official CV / Resume?",
-    answer: "Yes, you can click the 'Download CV' button in the navigation bar or across the site to view and download my official, printer-friendly PDF resume in a new tab anytime. It contains verified details of my education at University of Sargodha, 5-month internship at Bits Phile (Pvt), and certifications."
+    answer: "Yes, you can click the 'Download CV' button in the navigation bar or across the site to view and download my official, printer-friendly PDF resume in a new tab anytime. It contains verified details of my education at University of Sargodha, 2.5+ years of experience at Bits Phile (Pvt), and professional certifications."
   },
   {
     id: 4,
