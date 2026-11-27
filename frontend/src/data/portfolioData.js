@@ -1,8 +1,8 @@
 export const personalInfo = {
   name: "Hassan Akbar",
-  title: "Full Stack Developer",
+  title: "Full Stack Developer | Prompt Engineer",
   subTitle: "Building Responsive, User-Friendly Web Applications & High-Performance Full-Stack Systems",
-  experienceYears: "5+ Mos",
+  experienceYears: "2.5+ Yrs",
   completedProjects: "12+",
   clientSatisfaction: "100%",
   gitCommits: "1,200+",
@@ -11,7 +11,7 @@ export const personalInfo = {
   email: "akbarhassan918@gmail.com",
   phone: "+92 311 7092980",
   location: "Rawalpindi, Punjab, Pakistan",
-  availability: "Available for Freelance & Full-Time Roles",
+  availability: "Open to Remote & Full-Time Roles",
   socials: {
     github: "https://github.com/hassanakbar-dev",
     linkedin: "https://linkedin.com/in/hassan-akbar-804b54378",
@@ -20,13 +20,13 @@ export const personalInfo = {
     healthcare: "https://healthcare-system-eta-liart.vercel.app/",
   },
   resumeUrl: "/Hassan-Akbar-Resume.pdf",
-  aboutBio: `Full Stack Developer with a BSCS degree and a 5-month web development internship, experienced in building responsive web applications with React.js, Tailwind CSS, Node.js, Express.js, and MySQL. Delivered five full stack and front-end projects, four of them deployed live on Vercel, including a Logistics Management System, a Healthcare System, a TechSphere Solutions website, and a personal portfolio. Strong in RESTful API development, database design, CRUD operations, authentication, Git, and debugging. Seeking a Junior Full Stack Developer, React Developer, or Web Developer role.`,
-  shortBio: `Full Stack Developer specializing in React.js, Node.js, Express.js, MySQL, and Tailwind CSS. Built full-stack solutions with responsive UI, robust REST APIs, and automated cloud deployments.`
+  aboutBio: `Full Stack Developer and Prompt Engineer with a BSCS degree and 2.5+ years of experience at Bits Phile, building responsive web applications with React.js, Next.js, Node.js, Express.js, and MySQL. Delivered five projects, four of them live on Vercel, with strong skills in RESTful APIs, database design, and Git. Experienced in prompt engineering and AI-assisted tools including Base44, Claude, and Gemini. Open to remote roles.`,
+  shortBio: `Full Stack Developer & Prompt Engineer specializing in React.js, Next.js, Node.js, Express.js, MySQL, and Tailwind CSS. Built full-stack solutions with responsive UI, robust REST APIs, and automated cloud deployments.`
 };
 
 export const statsData = [
   { label: "Completed Projects", value: "12+", subtext: "Full-Stack & Web Apps", highlight: "100% Delivered" },
-  { label: "Practical Experience", value: "5+ Mos", subtext: "Bits Phile & Freelance", highlight: "Full-Stack Role" },
+  { label: "Practical Experience", value: "2.5+ Yrs", subtext: "Bits Phile & Freelance", highlight: "Full-Stack Role" },
   { label: "Client Satisfaction", value: "100%", subtext: "Verified Feedback", highlight: "5.0 Rating" },
   { label: "Git Commits", value: "1,200+", subtext: "Clean Version Control", highlight: "Active GitHub" },
   { label: "Avg Response Time", value: "< 12 Hrs", subtext: "Fast Communication", highlight: "Rapid Reply" },
