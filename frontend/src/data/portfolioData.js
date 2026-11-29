@@ -904,7 +904,7 @@ export const testimonialsData = [
     name: "Software Team Lead",
     role: "Senior Engineer",
     company: "Bits Phile (Pvt)",
-    text: "Hassan demonstrated exceptional dedication and technical curiosity throughout his 5-month web development internship. He mastered React and Express rapidly, wrote maintainable code, and delivered robust full-stack features on time.",
+    text: "Hassan demonstrated exceptional dedication and technical curiosity throughout his 2.5+ years of software development at Bits Phile. He mastered React and Express rapidly, wrote maintainable code, and delivered robust full-stack features on time.",
     rating: 5
   },
   {
