@@ -93,7 +93,7 @@ export default function About() {
           </p>
 
           <p>
-            During my 5-month on-site internship at <strong className="text-slate-800 dark:text-slate-200">Bits Phile (Pvt)</strong>, I worked directly on commercial web applications, designing RESTful APIs, authoring complex SQL queries, and refactoring front-end component hierarchies. I practice test-driven thinking, maintain strict version control standards on GitHub, and augment my workflow with state-of-the-art AI reasoning models (Gemini, Claude, DeepSeek).
+            During my <span className="text-cyan-600 dark:text-cyan-400 font-semibold">2.5+ years of work experience</span> at <strong className="text-slate-800 dark:text-slate-200">Bits Phile (Pvt)</strong>, I worked directly on commercial web applications, designing RESTful APIs, authoring complex SQL queries, and refactoring front-end component hierarchies. I practice test-driven thinking, maintain strict version control standards on GitHub, and augment my workflow with state-of-the-art AI reasoning models (Gemini, Claude, DeepSeek).
           </p>
 
           {/* Core Pillars */}
@@ -141,7 +141,7 @@ export default function About() {
             Comprehensive Skills Matrix
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm">
-            Categorized technical capabilities honed through practical project execution, academic studies, and industry internship.
+            Categorized technical capabilities honed through practical project execution, academic studies, and industry experience.
           </p>
         </div>
 
