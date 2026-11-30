@@ -63,14 +63,14 @@ const fallbackProjects = [
   },
   {
     id: 5,
-    title: 'Movie Search & CineVault Discovery App',
+    title: 'CineFlex Hub - Movie & TV Show Discovery App',
     category: 'Frontend',
-    description: 'A high-speed entertainment search engine that pulls data from movie databases, displaying HD movie posters, synopses, cast info, and ratings.',
-    tags: ['React.js', 'REST API', 'Tailwind CSS', 'Async/Await', 'Vite'],
-    live_demo: 'https://movie-search-app-eta.vercel.app',
+    description: 'A high-speed entertainment search engine that pulls data from movie databases, displaying HD movie posters, synopses, cast info, and ratings in real time.',
+    tags: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'REST API', 'Frontend', 'Vercel'],
+    live_demo: 'https://movie-search-app-ivory-zeta.vercel.app/',
     github: 'https://github.com/hassanakbar-dev/movie-search-app',
     featured: true,
-    image: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80',
+    image: '/cineflex.jpg',
     metrics: 'Instant Live Search • Asynchronous API'
   }
 ]
