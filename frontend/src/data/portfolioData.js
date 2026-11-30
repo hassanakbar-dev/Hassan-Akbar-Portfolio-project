@@ -20,6 +20,7 @@ export const personalInfo = {
     healthcare: "https://healthcare-system-eta-liart.vercel.app/",
     carwash: "https://carwash-project-ten.vercel.app/",
     realestate: "https://real-estate-project-sigma-nine.vercel.app/",
+    cineflex: "https://movie-search-app-ivory-zeta.vercel.app/",
   },
   resumeUrl: "/Hassan-Akbar-Resume.pdf",
   aboutBio: `Full Stack Developer and Prompt Engineer with a BSCS degree and 2.5+ years of experience at Bits Phile, building responsive web applications with React.js, Next.js, Node.js, Express.js, and MySQL. Delivered seven full-stack and web projects live on Vercel, including Luxe Estates Real Estate, CarWash.com, Logistics Management, Healthcare Management, TechSphere Solutions, and personal portfolio platforms. Strong in RESTful APIs, database design, and Git. Experienced in prompt engineering and AI-assisted tools including Base44, Claude, and Gemini. Open to remote roles.`,
@@ -287,21 +288,22 @@ export const projectsData = [
   },
   {
     id: 5,
-    title: "Movie Search & CineVault Discovery App",
+    title: "CineFlex Hub - Movie & TV Show Discovery App",
     category: "Frontend",
-    description: "A high-speed entertainment search engine that pulls data from movie databases, displaying HD movie posters, synopses, cast info, genre tags, and ratings in real time.",
+    description: "A fast, modern entertainment discovery application allowing users to search thousands of movies and TV series in real time, view high-res poster art, check release dates, inspect detailed storylines, and curate personal watchlists.",
     bullets: [
-      "Integrated third-party REST API with asynchronous fetch, debounced search query input, and robust network error recovery.",
-      "Designed modern streaming-style card grid with hover overlays, rating badges, and release year indicators.",
-      "Constructed responsive modal dialogs to inspect full plot summaries and related film recommendations.",
-      "Engineered lightweight bundle with zero heavy UI libraries, maximizing load performance on cellular data."
+      "Built interactive cinema exploration web app using React.js and modern asynchronous JavaScript (ES6+).",
+      "Integrated third-party movie database REST API with asynchronous fetch, debounced input query handling, and resilient error states.",
+      "Engineered responsive, accessible interface with HTML5 and CSS3 tailored for all screen resolutions.",
+      "Implemented client-side watchlist management, interactive modal previews, and live search feedback.",
+      "Deployed on Vercel with automated continuous deployment directly synced to public GitHub repository."
     ],
-    tags: ["React.js", "REST API", "Tailwind CSS", "Async/Await", "Vite"],
-    liveDemo: "https://movie-search-app-eta.vercel.app",
+    tags: ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3", "REST API", "Frontend", "Vercel"],
+    liveDemo: "https://movie-search-app-ivory-zeta.vercel.app/",
     github: "https://github.com/hassanakbar-dev/movie-search-app",
     featured: true,
-    image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80",
-    metrics: "Instant Live Search • Asynchronous API"
+    image: "/cineflex.jpg",
+    metrics: "Instant Live Search • Asynchronous API • 100% Responsive"
   },
   {
     id: 6,
