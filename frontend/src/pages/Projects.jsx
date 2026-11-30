@@ -4,7 +4,7 @@ import { FaLaptopCode, FaRocket, FaSearch, FaCode, FaExternalLinkAlt, FaGithub }
 import { projectsData } from '../data/portfolioData'
 import ProjectCard from '../components/ProjectCard'
 
-const categories = ['All', 'Full-Stack', 'Frontend', 'Web Apps']
+const categories = ['All', ...Array.from(new Set(projectsData.map((p) => p.category)))]
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState('All')
