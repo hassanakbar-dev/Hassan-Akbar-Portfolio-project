@@ -2,6 +2,30 @@ import { getPool, isDbConnected } from '../config/db.js'
 
 const fallbackProjects = [
   {
+    id: 10,
+    title: 'Luxe Estates - Architectural Residences & Real Estate Platform',
+    category: 'Full-Stack',
+    description: 'A luxury full-stack architectural real estate web application featuring curated premium properties in Islamabad, interactive private viewing reservations, categorized architectural portfolios, and dynamic contact inquiries.',
+    tags: ['React.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'MySQL', 'JavaScript (ES6+)', 'CSS3', 'HTML5', 'Full-Stack', 'Vercel'],
+    live_demo: 'https://real-estate-project-sigma-nine.vercel.app/',
+    github: 'https://github.com/hassanakbar-dev/Real-Estate-Project',
+    featured: true,
+    image: '/real-estate.jpg',
+    metrics: 'Architectural Showcase • MySQL Backed • 100% Responsive'
+  },
+  {
+    id: 9,
+    title: 'CarWash.com - Auto Detailing & Booking Platform',
+    category: 'Full-Stack',
+    description: 'A modern full-stack automotive wash and detailing web application featuring instant online booking, interactive service packages, customer reviews, dynamic pricing tiers, and an administrative booking management system.',
+    tags: ['React.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'MySQL', 'Full-Stack', 'Vercel'],
+    live_demo: 'https://carwash-project-ten.vercel.app/',
+    github: 'https://github.com/hassanakbar-dev/Carwash-Project',
+    featured: true,
+    image: '/carwash.jpg',
+    metrics: 'Instant Online Booking • MySQL Backed • 100% Responsive'
+  },
+  {
     id: 1,
     title: 'Logistics Management System',
     category: 'Full-Stack',
