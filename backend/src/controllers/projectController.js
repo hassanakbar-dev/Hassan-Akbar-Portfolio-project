@@ -62,18 +62,6 @@ const fallbackProjects = [
     metrics: 'Zero Booking Collisions • Full CRUD'
   },
   {
-    id: 4,
-    title: 'TaskFlow - Kanban & Agile Sprint Manager',
-    category: 'Web Apps',
-    description: 'An interactive productivity application featuring drag-and-drop style Kanban boards, priority badges, sprint task categorization, and persistent storage.',
-    tags: ['React.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Productivity', 'Web App'],
-    live_demo: 'https://taskflow-kanban-board.vercel.app/',
-    github: 'https://github.com/hassanakbar-dev/taskflow-manager',
-    featured: true,
-    image: 'https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80',
-    metrics: 'Real-time State • Persistent Storage'
-  },
-  {
     id: 5,
     title: 'Movie Search & CineVault Discovery App',
     category: 'Frontend',
