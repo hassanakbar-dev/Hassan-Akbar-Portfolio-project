@@ -28,12 +28,10 @@ export const personalInfo = {
 };
 
 export const statsData = [
-  { label: "Completed Projects", value: "12+", subtext: "Full-Stack & Web Apps", highlight: "100% Delivered" },
-  { label: "Practical Experience", value: "2.5+ Yrs", subtext: "Bits Phile & Freelance", highlight: "Full-Stack Role" },
-  { label: "Client Satisfaction", value: "100%", subtext: "Verified Feedback", highlight: "5.0 Rating" },
-  { label: "Git Commits", value: "1,200+", subtext: "Clean Version Control", highlight: "Active GitHub" },
-  { label: "Avg Response Time", value: "< 12 Hrs", subtext: "Fast Communication", highlight: "Rapid Reply" },
-  { label: "Core Web Vitals", value: "95+", subtext: "Lighthouse Performance", highlight: "Optimized" }
+  { label: "Work Experience", value: "2.5+ Yrs", subtext: "Full-Stack at Bits Phile", highlight: "Full-Stack Role" },
+  { label: "Projects Built", value: "7+", subtext: "Full-Stack & Web Apps", highlight: "Production-Ready" },
+  { label: "Live Deployments", value: "5+", subtext: "Running on Vercel", highlight: "Interactive Demos" },
+  { label: "Responsive Design", value: "100%", subtext: "Mobile, Tablet & Desktop", highlight: "Cross-Device Tested" }
 ];
 
 export const skillsData = [
