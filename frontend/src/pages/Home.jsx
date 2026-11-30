@@ -316,19 +316,19 @@ export default function Home() {
 
       {/* ----------------- METRICS & STATS STRIP ----------------- */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {statsData.map((stat, idx) => (
             <div
               key={idx}
-              className="glass-card p-5 rounded-2xl text-center space-y-1 hover:border-cyan-500/50 transition group"
+              className="glass-card p-6 rounded-2xl text-center space-y-1.5 hover:border-cyan-500/50 transition group"
             >
-              <span className="text-3xl font-extrabold text-cyan-600 dark:text-cyan-400 font-mono block group-hover:scale-105 transition-transform">
+              <span className="text-3xl sm:text-4xl font-extrabold text-cyan-600 dark:text-cyan-400 font-mono block group-hover:scale-105 transition-transform">
                 {stat.value}
               </span>
-              <span className="text-xs font-bold text-slate-800 dark:text-slate-200 block">
+              <span className="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-200 block">
                 {stat.label}
               </span>
-              <span className="text-[11px] text-slate-500 dark:text-slate-400 block">
+              <span className="text-xs text-slate-500 dark:text-slate-400 block">
                 {stat.subtext}
               </span>
             </div>
