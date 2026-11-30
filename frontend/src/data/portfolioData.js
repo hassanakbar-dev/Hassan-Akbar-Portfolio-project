@@ -18,9 +18,11 @@ export const personalInfo = {
     portfolio: "https://hassan-akbar-portfolio-project.vercel.app",
     techsphere: "https://techsphere-solutions.vercel.app/",
     healthcare: "https://healthcare-system-eta-liart.vercel.app/",
+    carwash: "https://carwash-project-ten.vercel.app/",
+    realestate: "https://real-estate-project-sigma-nine.vercel.app/",
   },
   resumeUrl: "/Hassan-Akbar-Resume.pdf",
-  aboutBio: `Full Stack Developer and Prompt Engineer with a BSCS degree and 2.5+ years of experience at Bits Phile, building responsive web applications with React.js, Next.js, Node.js, Express.js, and MySQL. Delivered five projects, four of them live on Vercel, with strong skills in RESTful APIs, database design, and Git. Experienced in prompt engineering and AI-assisted tools including Base44, Claude, and Gemini. Open to remote roles.`,
+  aboutBio: `Full Stack Developer and Prompt Engineer with a BSCS degree and 2.5+ years of experience at Bits Phile, building responsive web applications with React.js, Next.js, Node.js, Express.js, and MySQL. Delivered seven full-stack and web projects live on Vercel, including Luxe Estates Real Estate, CarWash.com, Logistics Management, Healthcare Management, TechSphere Solutions, and personal portfolio platforms. Strong in RESTful APIs, database design, and Git. Experienced in prompt engineering and AI-assisted tools including Base44, Claude, and Gemini. Open to remote roles.`,
   shortBio: `Full Stack Developer & Prompt Engineer specializing in React.js, Next.js, Node.js, Express.js, MySQL, and Tailwind CSS. Built full-stack solutions with responsive UI, robust REST APIs, and automated cloud deployments.`
 };
 
@@ -190,6 +192,44 @@ export const experienceData = [
 ];
 
 export const projectsData = [
+  {
+    id: 10,
+    title: "Luxe Estates - Architectural Residences & Real Estate Platform",
+    category: "Full-Stack",
+    description: "A luxury full-stack architectural real estate web application featuring curated premium properties in Islamabad, interactive private viewing reservations, categorized architectural portfolios, and dynamic contact inquiries.",
+    bullets: [
+      "Engineered full-stack luxury real estate application with React.js, Node.js, Express.js, and MySQL database.",
+      "Designed editorial-grade responsive user interfaces with Tailwind CSS, HTML5, CSS3, custom typography, and high-resolution galleries.",
+      "Implemented RESTful API endpoints for property inquiries, private viewing bookings, and real-time form validation.",
+      "Structured normalized MySQL relational database schemas for residences, agent portfolios, and customer consultation requests.",
+      "Optimized production assets with Vite and deployed with continuous integration on Vercel backed by GitHub version control."
+    ],
+    tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MySQL", "JavaScript (ES6+)", "CSS3", "HTML5", "Full-Stack", "Vercel"],
+    liveDemo: "https://real-estate-project-sigma-nine.vercel.app/",
+    github: "https://github.com/hassanakbar-dev/Real-Estate-Project",
+    featured: true,
+    image: "/real-estate.jpg",
+    metrics: "Architectural Showcase • MySQL Backed • 100% Responsive"
+  },
+  {
+    id: 9,
+    title: "CarWash.com - Auto Detailing & Booking Platform",
+    category: "Full-Stack",
+    description: "A modern full-stack automotive wash and detailing web application featuring instant online bookings, interactive service packages, customer reviews, dynamic pricing tiers, and an administrative management panel.",
+    bullets: [
+      "Architected full-stack car wash booking system using React.js, Node.js, Express.js, and MySQL database.",
+      "Engineered RESTful API endpoints for wash reservation, service package selection, and booking confirmation.",
+      "Designed high-converting, mobile-responsive UI with Tailwind CSS featuring high-contrast dark theme, video modal, and service packages.",
+      "Structured normalized MySQL database schemas to store appointments, customer inquiries, and administrative records.",
+      "Deployed application on Vercel with continuous deployment synced to public GitHub repository."
+    ],
+    tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MySQL", "Full-Stack", "Vercel"],
+    liveDemo: "https://carwash-project-ten.vercel.app/",
+    github: "https://github.com/hassanakbar-dev/Carwash-Project",
+    featured: true,
+    image: "/carwash.jpg",
+    metrics: "Instant Online Booking • MySQL Backed • 100% Responsive"
+  },
   {
     id: 3,
     title: "Healthcare Management System",
