@@ -103,7 +103,11 @@ const techBadges = [
 ]
 
 export default function Home() {
-  const featuredProjects = projectsData.filter((p) => p.featured)
+  // Specifically showcase TechSphere, Luxe Estates (Real-Estate), and Healthcare System on Home page
+  const homeFeaturedIds = [2, 10, 3]
+  const featuredProjects = homeFeaturedIds
+    .map((id) => projectsData.find((p) => p.id === id))
+    .filter(Boolean)
 
   return (
     <div className="space-y-24 md:space-y-32 pt-28 pb-20 overflow-hidden">
@@ -391,7 +395,7 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {featuredProjects.slice(0, 6).map((project) => (
+          {featuredProjects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
