@@ -210,17 +210,6 @@ async function seedInitialData() {
           'Zero Booking Collisions • Full CRUD'
         ],
         [
-          'TaskFlow - Kanban & Agile Sprint Manager',
-          'Web Apps',
-          'An interactive productivity application featuring drag-and-drop style Kanban boards, priority badges, sprint task categorization, and persistent storage.',
-          JSON.stringify(['React.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Productivity', 'Web App']),
-          'https://taskflow-kanban-board.vercel.app/',
-          'https://github.com/hassanakbar-dev/taskflow-manager',
-          true,
-          'https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80',
-          'Real-time State • Persistent Storage'
-        ],
-        [
           'Movie Search & CineVault Discovery App',
           'Frontend',
           'A high-speed entertainment search engine that pulls data from movie databases, displaying HD movie posters, synopses, cast info, and ratings.',
