@@ -155,6 +155,28 @@ async function seedInitialData() {
       
       const seedProjects = [
         [
+          'Luxe Estates - Architectural Residences & Real Estate Platform',
+          'Full-Stack',
+          'A luxury full-stack architectural real estate web application featuring curated premium properties in Islamabad, interactive private viewing reservations, categorized architectural portfolios, and dynamic contact inquiries.',
+          JSON.stringify(['React.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'MySQL', 'JavaScript (ES6+)', 'CSS3', 'HTML5', 'Full-Stack', 'Vercel']),
+          'https://real-estate-project-sigma-nine.vercel.app/',
+          'https://github.com/hassanakbar-dev/Real-Estate-Project',
+          true,
+          '/real-estate.jpg',
+          'Architectural Showcase • MySQL Backed • 100% Responsive'
+        ],
+        [
+          'CarWash.com - Auto Detailing & Booking Platform',
+          'Full-Stack',
+          'A modern full-stack automotive wash and detailing web application featuring instant online booking, interactive service packages, customer reviews, dynamic pricing tiers, and an administrative booking management system.',
+          JSON.stringify(['React.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'MySQL', 'Full-Stack', 'Vercel']),
+          'https://carwash-project-ten.vercel.app/',
+          'https://github.com/hassanakbar-dev/Carwash-Project',
+          true,
+          '/carwash.jpg',
+          'Instant Online Booking • MySQL Backed • 100% Responsive'
+        ],
+        [
           'Logistics Management System',
           'Full-Stack',
           'An enterprise-grade full-stack logistics management platform that streamlines shipment tracking, parcel assignment, driver fleet logs, and warehouse status reports.',
