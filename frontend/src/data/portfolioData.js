@@ -320,24 +320,6 @@ export const projectsData = [
     featured: false,
     image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80",
     metrics: "Cart State Management • 100% Responsive"
-  },
-  {
-    id: 8,
-    title: "WeatherSphere - Real-Time Meteorological Radar",
-    category: "Frontend",
-    description: "A hyper-local weather tracking application featuring 5-day forecasts, wind speed indicators, humidity gauges, and atmospheric pressure metrics via OpenWeather API.",
-    bullets: [
-      "Connected to real-time weather API using asynchronous async/await pipelines with fallback default cities.",
-      "Built dynamic weather condition cards that adapt colors and icons based on temperature, rain, or clear skies.",
-      "Implemented geolocation search to automatically retrieve current conditions for the user’s local area.",
-      "Optimized responsive UI with clean metric dials, wind velocity meters, and UV index estimates."
-    ],
-    tags: ["React.js", "OpenWeather API", "Tailwind CSS", "Geolocation", "Frontend"],
-    liveDemo: "https://movie-search-app-eta.vercel.app",
-    github: "https://github.com/hassanakbar-dev",
-    featured: false,
-    image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=800&q=80",
-    metrics: "Real-time Radar • Geolocation API"
   }
 ];
 
