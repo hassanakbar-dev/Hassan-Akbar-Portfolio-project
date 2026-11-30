@@ -229,6 +229,32 @@ export default function Home() {
                 </span>
                 <span>TechSphere Demo</span>
               </a>
+              <a
+                href={personalInfo.socials.carwash}
+                target="_blank"
+                rel="noreferrer"
+                className="px-4 py-2 rounded-full bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-amber-500 dark:hover:text-amber-400 hover:border-amber-500/40 shadow-sm transition flex items-center gap-2 group"
+                title="CarWash.com Live App"
+              >
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+                </span>
+                <span>CarWash Demo</span>
+              </a>
+              <a
+                href={personalInfo.socials.realestate}
+                target="_blank"
+                rel="noreferrer"
+                className="px-4 py-2 rounded-full bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-rose-500 dark:hover:text-rose-400 hover:border-rose-500/40 shadow-sm transition flex items-center gap-2 group"
+                title="Luxe Estates Live App"
+              >
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
+                </span>
+                <span>Luxe Estates Demo</span>
+              </a>
             </div>
 
           </div>
@@ -352,7 +378,7 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {featuredProjects.slice(0, 3).map((project) => (
+          {featuredProjects.slice(0, 6).map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
