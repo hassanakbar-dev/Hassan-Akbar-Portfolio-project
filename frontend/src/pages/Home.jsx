@@ -255,6 +255,19 @@ export default function Home() {
                 </span>
                 <span>Luxe Estates Demo</span>
               </a>
+              <a
+                href={personalInfo.socials.cineflex}
+                target="_blank"
+                rel="noreferrer"
+                className="px-4 py-2 rounded-full bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-red-500 dark:hover:text-red-400 hover:border-red-500/40 shadow-sm transition flex items-center gap-2 group"
+                title="CineFlex Hub Live App"
+              >
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+                </span>
+                <span>CineFlex Demo</span>
+              </a>
             </div>
 
           </div>
