@@ -210,14 +210,14 @@ async function seedInitialData() {
           'Zero Booking Collisions • Full CRUD'
         ],
         [
-          'Movie Search & CineVault Discovery App',
+          'CineFlex Hub - Movie & TV Show Discovery App',
           'Frontend',
           'A high-speed entertainment search engine that pulls data from movie databases, displaying HD movie posters, synopses, cast info, and ratings.',
-          JSON.stringify(['React.js', 'REST API', 'Tailwind CSS', 'Async/Await', 'Vite']),
-          'https://movie-search-app-eta.vercel.app',
+          JSON.stringify(['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'REST API', 'Frontend', 'Vercel']),
+          'https://movie-search-app-ivory-zeta.vercel.app/',
           'https://github.com/hassanakbar-dev/movie-search-app',
           true,
-          'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80',
+          '/cineflex.jpg',
           'Instant Live Search • Asynchronous API'
         ]
       ]
