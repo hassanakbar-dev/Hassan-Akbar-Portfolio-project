@@ -220,58 +220,6 @@ export default function Home() {
               >
                 <FaLinkedin className="w-5 h-5" />
               </a>
-              <a
-                href={personalInfo.socials.techsphere}
-                target="_blank"
-                rel="noreferrer"
-                className="px-4 py-2 rounded-full bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 hover:border-cyan-500/40 shadow-sm transition flex items-center gap-2 group"
-                title="TechSphere Solutions Live App"
-              >
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                </span>
-                <span>TechSphere Demo</span>
-              </a>
-              <a
-                href={personalInfo.socials.carwash}
-                target="_blank"
-                rel="noreferrer"
-                className="px-4 py-2 rounded-full bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-amber-500 dark:hover:text-amber-400 hover:border-amber-500/40 shadow-sm transition flex items-center gap-2 group"
-                title="CarWash.com Live App"
-              >
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
-                </span>
-                <span>CarWash Demo</span>
-              </a>
-              <a
-                href={personalInfo.socials.realestate}
-                target="_blank"
-                rel="noreferrer"
-                className="px-4 py-2 rounded-full bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-rose-500 dark:hover:text-rose-400 hover:border-rose-500/40 shadow-sm transition flex items-center gap-2 group"
-                title="Luxe Estates Live App"
-              >
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
-                </span>
-                <span>Luxe Estates Demo</span>
-              </a>
-              <a
-                href={personalInfo.socials.cineflex}
-                target="_blank"
-                rel="noreferrer"
-                className="px-4 py-2 rounded-full bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-red-500 dark:hover:text-red-400 hover:border-red-500/40 shadow-sm transition flex items-center gap-2 group"
-                title="CineFlex Hub Live App"
-              >
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
-                </span>
-                <span>CineFlex Demo</span>
-              </a>
             </div>
 
           </div>
