@@ -286,24 +286,6 @@ export const projectsData = [
     metrics: "98 Lighthouse Score • Production Deployed"
   },
   {
-    id: 4,
-    title: "TaskFlow - Kanban & Agile Sprint Manager",
-    category: "Web Apps",
-    description: "An interactive productivity application featuring drag-and-drop style Kanban boards, priority badges, sprint task categorization, and persistent browser storage.",
-    bullets: [
-      "Built dynamic task workflow manager with columns for Backlog, In Progress, Review, and Completed.",
-      "Implemented real-time search filtering, tag queries, task sorting by priority (High, Medium, Low), and due-date alerts.",
-      "Used React hooks (useState, useEffect, useReducer) and localStorage synchronization to preserve boards across sessions.",
-      "Added dark/light theme switching with smooth CSS transitions and accessible keyboard navigation."
-    ],
-    tags: ["React.js", "JavaScript (ES6+)", "Tailwind CSS", "Productivity", "Web App"],
-    liveDemo: "https://taskflow-kanban-board.vercel.app/",
-    github: "https://github.com/hassanakbar-dev/taskflow-manager",
-    featured: true,
-    image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80",
-    metrics: "Real-time State • Persistent Storage"
-  },
-  {
     id: 5,
     title: "Movie Search & CineVault Discovery App",
     category: "Frontend",
@@ -338,24 +320,6 @@ export const projectsData = [
     featured: false,
     image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80",
     metrics: "Cart State Management • 100% Responsive"
-  },
-  {
-    id: 7,
-    title: "DevPulse - Developer Portfolio & Tech Blog",
-    category: "Web Apps",
-    description: "A clean, modern developer documentation and portfolio engine built with React, featuring code syntax highlights, markdown support, and interactive project cards.",
-    bullets: [
-      "Engineered developer-centric platform featuring code block styling, copy-to-clipboard functionality, and tag taxonomy.",
-      "Integrated theme switching (Light / Dark mode) with CSS custom properties and instant contrast toggling.",
-      "Structured SEO metadata, Open Graph cards, and dynamic document titles for each article route.",
-      "Deployed on Vercel with automatic continuous deployment triggered upon GitHub repository push."
-    ],
-    tags: ["React.js", "Tailwind CSS", "Markdown", "Vercel", "Web App"],
-    liveDemo: "https://techsphere-solutions.vercel.app/",
-    github: "https://github.com/hassanakbar-dev",
-    featured: false,
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-    metrics: "CI/CD Auto-Deploy • Syntax Highlight"
   },
   {
     id: 8,
